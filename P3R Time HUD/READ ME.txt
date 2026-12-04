@@ -1,0 +1,39 @@
+REMEMBER: The "wave" isn't animated! The banner alone stands as a single .png file. There is no movement to the wave nor is it registered through the code. This alone also isn't an exact replica of the HUD (ahem.. the fonts)
+
+If you want to change the color of the "STATUS TEXTS" to blue, you can simply rename the banners' file name to: "weekday_blue.png" and vice versa for another. If I remember correctly, this can be edited on the .lua file through Visual Studio Code. Should you want another color, you can edit them to your desired editing app and paste your edited files in there.
+
+The size is intended for 1920x1080 desktops, if you want to resize it then do so.
+
+You can also add some dates for the "Holiday" banner to show up, the guide should be inside the .lua file.
+
+Make sure upon extracting this file, go to @Resources -> Fonts and install the .ttf. For the Helvetica font, I don't think I am allowed to redistribute--you may download the font itself and install. If the designated .ttf doesn't load upon installation of the font, edit the FontFace section, which you can find here: 
+
+; 2. Date (e.g., 12/1)
+[MeterDate]
+Meter=String
+MeasureName=MeasureDate
+X=40
+Y=39
+FontFace=Helvetica
+FontSize=28
+FontColor=#WhiteText#
+AntiAlias=1
+
+------------------------------
+
+FEATURES:
+Depending on the day, the banner can change to "weekday", "weekend", "holiday" on real-time following your system. Yes, Dark Hour is included too! The Moon Phases work as well.
+
+------------------------------
+
+CREDITS:
+- Banners and overall graphics (excluding the moon): 333
+- Inspirations: Atlus/SEGA, @edlegacy (https://www.youtube.com/@edlegacy100)
+- Original Idea: haruno19 (https://www.deviantart.com/haruno19/gallery)
+
+┏━━━┳━━━┳━━━┓
+┃┏━┓┃┏━┓┃┏━┓┃
+┗┛┏┛┣┛┏┛┣┛┏┛┃
+┏┓┗┓┣┓┗┓┣┓┗┓┃
+┃┗━┛┃┗━┛┃┗━┛┃
+┗━━━┻━━━┻━━━┛.netlify.app/
